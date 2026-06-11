@@ -1,0 +1,6 @@
+{
+  "name": "Nexus Prime AI Dashboard",
+  "description": "The central command center for Nexus Prime - a self-evolving, recyclical MEV, storage compression, and yield optimization engine on Solana.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
